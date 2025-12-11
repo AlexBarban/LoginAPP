@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="gray">#FF808080</color>
+    <color name="red">#FFFF0000</color>
+    <color name="green">#FF00FF00</color>
+    <color name="blue">#FF0000FF</color>
+    <color name="yellow">#FFFFEB3B</color>
+    <color name="cielo">#AD1AE1F8</color>
+    <color name="rosa">#87DE5BF2</color>
+    <color name="violeta">#910FA8</color>
+    <color name="rosarosa">#E5FA9EE2</color>
+
+
+
+
+</resources>

@@ -1,0 +1,159 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@drawable/fondo_pantalla"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation = "vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <!-- LOS ELEMENTOS SE RESTRINGEN CON RESPECTO A OTROS ELEMENTOS -->
+    <!-- CADA ELEMENTO MINIMO TIENE QUE TENER UNA RESTRICCIÓN POR EJE  -->
+    <!-- CADA ELEMENTO MINIMO TIENE QUE TENER UN ID PARA ASOCIARLO CON EL RESTO  -->
+
+    <ImageView
+        android:id="@+id/imagenLogin"
+        android:layout_width="300dp"
+        android:layout_height="200dp"
+        android:src="@drawable/contrasena"
+        app:layout_constraintBottom_toTopOf="@+id/guideline3"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <EditText
+        android:id="@+id/editMail"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:background="@drawable/fondo_edit"
+        android:drawablePadding="12dp"
+        android:hint="Introduce el email"
+        android:inputType="textEmailAddress"
+        android:paddingLeft="12dp"
+        app:layout_constraintEnd_toEndOf="@+id/imagenLogin"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/imagenLogin"
+        app:layout_constraintTop_toTopOf="@+id/guideline3" />
+
+
+    <EditText
+        android:id= "@+id/editPass"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="84dp"
+        android:background="@drawable/fondo_edit"
+        android:drawablePadding="12dp"
+        android:hint="Introduce la contraseña"
+        android:inputType="textPassword"
+        android:paddingLeft="12dp"
+        app:layout_constraintEnd_toEndOf="@+id/imagenLogin"
+        app:layout_constraintHorizontal_bias="0.0"
+        app:layout_constraintStart_toStartOf="@+id/imagenLogin"
+        app:layout_constraintTop_toTopOf="@+id/guideline3" />
+
+
+    <TextView
+        android:id="@+id/textoPass"
+        android:layout_marginTop="12dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="¿Olvidaste la contraseña?"
+        app:layout_constraintEnd_toEndOf="@+id/editPass"
+        app:layout_constraintTop_toBottomOf="@+id/editPass" />
+
+    <CheckBox
+        android:layout_marginTop="12dp"
+        android:id="@+id/checkRecordar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Recordar contraseña"
+        app:layout_constraintTop_toBottomOf="@+id/textoPass"
+        app:layout_constraintEnd_toEndOf="@+id/textoPass"/>
+
+    <Spinner
+        android:entries="@array/plataformas"
+        android:layout_marginTop="12dp"
+        android:id="@+id/spinnerPlataforma"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="@+id/textoPass"
+        app:layout_constraintStart_toStartOf="@+id/editMail"
+        app:layout_constraintTop_toBottomOf="@+id/checkRecordar" />
+
+    <ImageButton
+        android:layout_marginTop="24dp"
+        android:id="@+id/botonfacebook"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:src="@drawable/facebook"
+        android:scaleType="fitXY"
+        app:layout_constraintStart_toStartOf="@+id/spinnerPlataforma"
+        app:layout_constraintTop_toBottomOf="@+id/spinnerPlataforma"
+        />
+
+    <ImageButton
+        android:id="@+id/botonGit"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/github"
+        app:layout_constraintBottom_toBottomOf="@+id/botonfacebook"
+        app:layout_constraintEnd_toEndOf="@+id/spinnerPlataforma"
+        app:layout_constraintTop_toTopOf="@+id/botonfacebook" />
+
+
+    <ImageButton
+        android:id="@+id/botonAdri"
+        android:layout_width="42dp"
+        android:layout_height="42dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/adriana"
+        app:layout_constraintBottom_toBottomOf="@+id/botonfacebook"
+        app:layout_constraintEnd_toEndOf="@+id/botonGit"
+        app:layout_constraintHorizontal_bias="0.503"
+        app:layout_constraintStart_toStartOf="@+id/botonfacebook"
+        app:layout_constraintTop_toTopOf="@+id/botonfacebook"
+        app:layout_constraintVertical_bias="0.0" />
+
+    <Button
+        android:layout_marginTop="0dp"
+        android:text="Login"
+        android:id="@+id/botonLogin"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="@+id/spinnerPlataforma"
+        app:layout_constraintStart_toStartOf="@+id/spinnerPlataforma"
+        app:layout_constraintTop_toBottomOf="@+id/botonAdri" />
+
+
+    <ImageView
+        android:layout_width="50dp"
+        android:layout_height="50dp"
+        android:scaleType="fitXY"
+        android:src="@drawable/infoazul"
+        app:layout_constraintBottom_toTopOf="@+id/spinnerPlataforma"
+        app:layout_constraintEnd_toStartOf="@+id/checkRecordar"
+        app:layout_constraintStart_toStartOf="@+id/editPass"
+        app:layout_constraintTop_toBottomOf="@+id/editPass" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintGuide_end="456dp" />
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/guideline3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.4" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

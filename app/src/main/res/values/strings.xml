@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">LoginAPP</string>
+
+    <string-array name="plataformas">
+        <item>Facebook</item>
+        <item>Adriana</item>
+        <item>Github</item>
+    </string-array>
+
+
+</resources>
